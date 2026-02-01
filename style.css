@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #1d2671, #c33764, #3a1c71, #ff512f);
+  background-size: 400% 400%;
+  animation: bgMove 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  width: 100%;
+  max-width: 380px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(12px);
+  border-radius: 22px;
+  padding: 30px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+.profile img {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.profile h1 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.profile p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.links a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  border-radius: 35px;
+  margin-bottom: 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.links a:hover {
+  transform: translateY(-3px) scale(1.04);
+}
+
+.links .left {
+  position: absolute;
+  left: 20px;
+  font-size: 20px;
+}
+
+.links .right {
+  position: absolute;
+  right: 20px;
+  font-size: 14px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.links a:hover .right {
+  opacity: 1;
+  right: 15px;
+}
+
+/* Warna tiap platform */
+.ig { background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045); }
+.tt { background: linear-gradient(135deg, #000000, #222); }
+.dc { background: linear-gradient(135deg, #5865F2, #404EED); }
+.tg { background: linear-gradient(135deg, #0088cc, #229ED9); }
+
+footer {
+  margin-top: 25px;
+  font-size: 12px;
+  opacity: 0.6;
+}
